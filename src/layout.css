@@ -1,0 +1,153 @@
+/* Device-based spacing. Background stays full screen; card content stays centered. */
+.ny {
+  --pad-x: clamp(16px, 4.2vw, 40px) !important;
+  --pad-y: clamp(16px, 3vh, 32px) !important;
+  --gap: clamp(8px, 1.6vw, 18px) !important;
+  --gap-lg: clamp(12px, 2.4vw, 28px) !important;
+  --card: 720px !important;
+  --gallery: 1080px !important;
+  padding-top: max(var(--pad-y), env(safe-area-inset-top)) !important;
+  padding-right: max(var(--pad-x), env(safe-area-inset-right)) !important;
+  padding-bottom: max(calc(var(--pad-y) + 20px), env(safe-area-inset-bottom)) !important;
+  padding-left: max(var(--pad-x), env(safe-area-inset-left)) !important;
+}
+
+.ny .wrap,
+.ny .hello,
+.ny .card-in,
+.ny .panel,
+.ny .nav {
+  width: min(var(--card), 100%) !important;
+  max-width: var(--card) !important;
+  margin-inline: auto !important;
+}
+
+.ny.show-mode {
+  padding: 0 !important;
+}
+
+.ny.show-mode .wrap.show-wrap,
+.ny.show-mode .show {
+  width: min(820px, 100%) !important;
+  max-width: 820px !important;
+}
+
+.ny .wrap {
+  margin-block: auto !important;
+}
+
+.ny .wrap.gallery,
+.ny .wrap.gallery .card-in,
+.ny .wrap.gallery .panel,
+.ny .wrap.gallery .nav,
+.ny .wrap.star,
+.ny .wrap.star .card-in,
+.ny .wrap.star .panel,
+.ny .wrap.star .nav {
+  width: min(var(--gallery), 100%) !important;
+  max-width: var(--gallery) !important;
+}
+
+.ny .wrap.gallery h1 {
+  font-size: clamp(1.7rem, 1.1rem + 3.4vw, 3.1rem) !important;
+}
+
+.ny .wrap.gallery .lead {
+  display: none;
+}
+
+.ny .wrap.gallery .count {
+  margin-bottom: 8px;
+}
+
+.ny .photos,
+.ny .her-blog,
+.ny .scene,
+.ny .coverflow-wrap,
+.ny .coverflow-stage,
+.ny .coverflow,
+.ny .list,
+.ny .reasons,
+.ny .reason-grid,
+.ny .star-stage,
+.ny .star-sky,
+.ny .star-pips,
+.ny .lantern-row,
+.ny .wish-reveal,
+.ny .count,
+.ny .choices {
+  width: 100% !important;
+  max-width: 100% !important;
+}
+
+.ny .panel {
+  padding: clamp(16px, 3vw, 28px) clamp(14px, 2.8vw, 24px) !important;
+}
+
+.ny h1 {
+  font-size: clamp(2.05rem, 1.15rem + 5.8vw, 5rem) !important;
+}
+
+.ny h2 {
+  font-size: clamp(1.6rem, 1.1rem + 3vw, 2.7rem) !important;
+}
+
+@media (max-width: 1100px) {
+  .ny {
+    --gallery: min(920px, 100%) !important;
+  }
+}
+
+@media (max-width: 900px) {
+  .ny {
+    --card: min(640px, 100%) !important;
+    --gallery: 100% !important;
+  }
+}
+
+@media (max-width: 820px) {
+  .ny {
+    --card: 100% !important;
+    --gallery: 100% !important;
+  }
+
+  .ny .wrap.gallery .panel,
+  .ny .wrap.star .panel {
+    padding-left: 10px !important;
+    padding-right: 10px !important;
+  }
+}
+
+@media (max-width: 640px) {
+  .ny {
+    --pad-x: 16px !important;
+  }
+
+  .ny h1 {
+    font-size: clamp(2rem, 8.6vw, 2.65rem) !important;
+  }
+}
+
+@media (max-width: 380px) {
+  .ny {
+    --pad-x: 12px !important;
+  }
+}
+
+@media (max-height: 560px) {
+  .ny {
+    --pad-y: 10px !important;
+  }
+
+  .ny h1 {
+    font-size: clamp(1.75rem, 7.2vh, 2.5rem) !important;
+  }
+}
+
+@media (min-width: 1440px) {
+  .ny {
+    --card: 760px !important;
+    --gallery: 1180px !important;
+    --pad-x: 48px !important;
+  }
+}

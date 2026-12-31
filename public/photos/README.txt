@@ -1,1 +1,4 @@
-Add photos here: her1.jpg, her2.jpg, her3.jpg, us1.jpg, us2.jpg, us3.jpg
+Photos used by the New Year card:
+her-peace.jpg, her-balcony.jpg, her-ledge.jpg, her-hills.jpg, her-tree.jpg,
+her-swing.jpg, her-lights.jpg, her-flower.jpg, her-smile.jpg,
+her-heart.jpg, us-day.jpg, us-night.jpg, us-coffee.jpg
