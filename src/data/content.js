@@ -120,7 +120,7 @@ export const STAR_WISHES = [
 ];
 
 export const FINAL_NOTE =
-  "You're a really special friend to me. I'd love to make more memories with you this year, and maybe we could start with a coffee?";
+  "You're a really special friend to me. I'd love to make more memories with you this year, and maybe we could start with a chaii?";
 
 export const SHOW = {
   helloKicker: "A surprise for you",
